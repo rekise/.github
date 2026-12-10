@@ -4,8 +4,9 @@
 <!-- If there’s any other PR that should be merged before yours. -->
 
 ## What?
-Associated GH issue, Fixes <>
+Fixes rekise/robotics-forum#<issue number>
 <!--See https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue -->
+<!-- Required: the "Linked issue" check fails a PR that closes no issue. Name the repo, not just #n. -->
 <!-- Briefly describe what changes you made. -->
 
 ## Why?
